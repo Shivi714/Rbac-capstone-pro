@@ -1,0 +1,38 @@
+/* Highlight active nav link */
+.active-link {
+  background-color: #333;
+  color: #fff !important;
+}
+
+/* Post form styling */
+.post-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.post-form input,
+.post-form textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+.post-form button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  width: 150px;
+  align-self: flex-start;
+}
+
+.post-form button:hover {
+  background-color: #2980b9;
+}
